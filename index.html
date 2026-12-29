@@ -13,10 +13,10 @@
       padding: 0 0 60px;
       margin: 0;
     }
-   .logo {
+    .logo {
       display: block;
       width: 100%;
-      max-width: 720 px;
+      max-width: 720px;
       height: auto;
       margin: 24px auto;
       padding: 12px;
@@ -24,20 +24,182 @@
       box-sizing: border-box;
       border-radius: 12px;
     }
-    h1 {
-      font-size: 3rem;
-      letter-spacing: 4px;
-      margin: 0 0 12px;
-    }
-    p {
+    h2 {
       color: #ccc;
       font-size: 1.2rem;
+      font-weight: normal;
       padding: 0 20px;
+      margin-bottom: 40px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .card {
+      background-color: #1a1a1a;
+      border: 1px solid #333;
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 8px;
+      background-color: #222;
+      margin-bottom: 12px;
+    }
+    .card h3 {
+      font-size: 1.1rem;
+      margin: 8px 0;
+      letter-spacing: 1px;
+    }
+    .card p {
+      color: #aaa;
+      font-size: 0.9rem;
+      margin: 0 0 12px;
+    }
+    .price {
+      font-size: 1.1rem;
+      font-weight: bold;
+      margin-bottom: 12px;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #fff;
+      color: #111;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+    .btn:hover {
+      background-color: #ddd;
     }
   </style>
 </head>
 <body>
+
   <img src="Crowned Victory Logo.png" alt="Victory Logo" class="logo">
-  <h2>Digital planners and apparel — storefront launching soon.</h2>
+  <h2>Digital planners and apparel</h2>
+
+  <div class="grid">
+    <!-- Item 1 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300x220/222/fff?text=Item+1" alt="Product 1">
+      <h3>Victory Digital Planner</h3>
+      <p>Daily & weekly planner PDF.</p>
+      <div class="price">£15.00</div>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+
+    <!-- Item 2 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300x220/222/fff?text=Item+2" alt="Product 2">
+      <h3>Victory Hoodie</h3>
+      <p>Heavyweight black pullover hoodie.</p>
+      <div class="price">£45.00</div>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+
+    <!-- Item 3 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300x220/222/fff?text=Item+3" alt="Product 3">
+      <h3>Item 3 Title</h3>
+      <p>Short product description.</p>
+      <div class="price">£20.00</div>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+
+    <!-- Item 4 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300x220/222/fff?text=Item+4" alt="Product 4">
+      <h3>Item 4 Title</h3>
+      <p>Short product description.</p>
+      <div class="price">£20.00</div>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+
+    <!-- Item 5 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300x220/222/fff?text=Item+5" alt="Product 5">
+      <h3>Item 5 Title</h3>
+      <p>Short product description.</p>
+      <div class="price">£20.00</div>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+
+    <!-- Item 6 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300x220/222/fff?text=Item+6" alt="Product 6">
+      <h3>Item 6 Title</h3>
+      <p>Short product description.</p>
+      <div class="price">£20.00</div>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+
+    <!-- Item 7 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300x220/222/fff?text=Item+7" alt="Product 7">
+      <h3>Item 7 Title</h3>
+      <p>Short product description.</p>
+      <div class="price">£20.00</div>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+
+    <!-- Item 8 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300x220/222/fff?text=Item+8" alt="Product 8">
+      <h3>Item 8 Title</h3>
+      <p>Short product description.</p>
+      <div class="price">£20.00</div>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+
+    <!-- Item 9 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300x220/222/fff?text=Item+9" alt="Product 9">
+      <h3>Item 9 Title</h3>
+      <p>Short product description.</p>
+      <div class="price">£20.00</div>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+
+    <!-- Item 10 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300x220/222/fff?text=Item+10" alt="Product 10">
+      <h3>Item 10 Title</h3>
+      <p>Short product description.</p>
+      <div class="price">£20.00</div>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+
+    <!-- Item 11 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300x220/222/fff?text=Item+11" alt="Product 11">
+      <h3>Item 11 Title</h3>
+      <p>Short product description.</p>
+      <div class="price">£20.00</div>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+
+    <!-- Item 12 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300x220/222/fff?text=Item+12" alt="Product 12">
+      <h3>Item 12 Title</h3>
+      <p>Short product description.</p>
+      <div class="price">£20.00</div>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </div>
+
 </body>
 </html>
