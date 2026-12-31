@@ -349,4 +349,685 @@
     }
 
     .card:hover {
-      border-color: rgba(240,
+      border-color: rgba(240, 202, 89, 0.45);
+      transform: translateY(-2px);
+    }
+
+    .card-img {
+      width: 100%;
+      height: 190px;
+      border-radius: 8px;
+      background-color: var(--bg-elevated);
+      border: 1px dashed var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      margin-bottom: 14px;
+    }
+
+    .card-tag {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      margin-bottom: 14px;
+    }
+
+    .price {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+
+    .card-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .card-actions .btn-gold,
+    .card-actions .btn-dark {
+      width: 100%;
+      padding: 10px 14px;
+      text-align: center;
+      box-shadow: none;
+    }
+
+    /* Goal Hub Banner */
+    .goal-hub {
+      background: linear-gradient(135deg, #15171f 0%, #0f1116 100%);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 36px 28px;
+      text-align: center;
+    }
+
+    .goal-hub h2 {
+      font-size: 1.6rem;
+      margin-bottom: 10px;
+    }
+
+    .goal-hub p {
+      color: var(--text-muted);
+      max-width: 560px;
+      margin: 0 auto 22px;
+    }
+
+    /* Cart Drawer */
+    .cart-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.65);
+      z-index: 200;
+    }
+
+    .cart-overlay.open {
+      display: block;
+    }
+
+    .cart-drawer {
+      position: fixed;
+      top: 0;
+      right: -380px;
+      width: 340px;
+      max-width: 92vw;
+      height: 100%;
+      background-color: var(--bg-card);
+      border-left: 1px solid var(--border);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: right 0.25s ease;
+      z-index: 201;
+    }
+
+    .cart-drawer.open {
+      right: 0;
+    }
+
+    .cart-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .close-btn {
+      background: none;
+      border: none;
+      color: var(--text);
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    .cart-items {
+      flex: 1;
+      overflow-y: auto;
+      margin: 14px 0;
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.88rem;
+    }
+
+    .qty-controls button {
+      background: var(--bg-elevated);
+      color: var(--text);
+      border: 1px solid var(--border);
+      width: 24px;
+      height: 24px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .discount-box {
+      margin-bottom: 12px;
+    }
+
+    .discount-box label {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+
+    .discount-row {
+      display: flex;
+      gap: 6px;
+    }
+
+    .discount-row input {
+      flex: 1;
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      color: var(--text);
+      padding: 8px 10px;
+      font-size: 0.85rem;
+      outline: none;
+    }
+
+    .discount-msg {
+      font-size: 0.78rem;
+      margin-top: 5px;
+      min-height: 16px;
+    }
+
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      margin-bottom: 8px;
+    }
+
+    .summary-total {
+      display: flex;
+      justify-content: space-between;
+      font-size: 1.1rem;
+      font-weight: 800;
+      margin: 10px 0 14px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 24px 44px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+    }
+
+    footer a {
+      color: var(--text);
+      text-decoration: none;
+      margin: 0 12px;
+    }
+
+    footer a:hover {
+      color: var(--gold);
+    }
+
+    @media (max-width: 720px) {
+      .navbar {
+        padding: 12px 16px;
+      }
+      .nav-links {
+        gap: 14px;
+      }
+      .hero {
+        padding: 56px 16px 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <a href="#home" class="brand">
+      <svg width="30" height="28" viewBox="0 0 36 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M11 8L14 3L18 6.5L22 3L25 8H11Z" fill="#F0CA59"/>
+        <path d="M4 11L18 30L32 11H24.5L18 20L11.5 11H4Z" fill="#FFFFFF"/>
+      </svg>
+      <span class="brand-wordmark">VICTORY</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#planners">Planners</a>
+      <a href="#apparel">Apparel</a>
+      <a href="#gear">Bottles &amp; Gear</a>
+      <a href="#goal-hub">Goal Hub</a>
+    </nav>
+
+    <div class="nav-actions">
+      <select class="region-select" id="currency-select" aria-label="Select region and currency" onchange="changeCurrency(this.value)">
+        <option value="GBP">🇬🇧 English (UK) — £</option>
+        <option value="USD">🇺🇸 English (US) — $</option>
+        <option value="EUR">🇪🇺 English (EU) — €</option>
+        <option value="CAD">🇨🇦 English (CA) — CA$</option>
+        <option value="AUD">🇦🇺 English (AU) — A$</option>
+      </select>
+      <button class="cart-btn" type="button" onclick="toggleCart()" aria-label="Open Cart">
+        Cart <span class="cart-badge" id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      <span>VICTORY DIGITAL &amp; POD STUDIO</span>
+    </div>
+    <h1>WE HELP YOU REACH YOUR GOALS</h1>
+    <p class="hero-subtitle">
+      Practical goal planners, breathable performance wear, and everyday hydration &amp; tech gear built to keep you moving forward.
+    </p>
+    <div class="hero-actions">
+      <a href="#planners" class="btn-gold">Explore Planners</a>
+      <a href="#gear" class="btn-dark">Bottles &amp; Gear</a>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="hero-divider-wrap">
+    <div class="hero-divider-line"></div>
+    <a href="#stats" class="scroll-arrow" aria-label="Scroll down">&#8595;</a>
+  </div>
+
+  <!-- Stats -->
+  <section class="stats-row" id="stats">
+    <div>
+      <div class="stat-title">Instant</div>
+      <div class="stat-desc">Digital Planner Downloads</div>
+    </div>
+    <div>
+      <div class="stat-title">On-Demand</div>
+      <div class="stat-desc">Quality Apparel &amp; Gear</div>
+    </div>
+    <div>
+      <div class="stat-title">5 Regions</div>
+      <div class="stat-desc">UK, US, EU, CA &amp; AU Pricing</div>
+    </div>
+    <div>
+      <div class="stat-title">12 Items</div>
+      <div class="stat-desc">Planners, Apparel &amp; Gear</div>
+    </div>
+  </section>
+
+  <!-- Planners Section -->
+  <section class="section" id="planners">
+    <div class="section-header">
+      <h2>Planners</h2>
+      <p>Instant digital PDF downloads to structure your days and goals.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div>
+          <div class="card-img">IMAGE COMING SOON</div>
+          <div class="card-tag">Digital PDF</div>
+          <h3>Victory Digital Planner</h3>
+          <p>Daily and weekly planner PDF download.</p>
+          <div class="price" data-gbp="15">£15.00</div>
+        </div>
+        <div class="card-actions">
+          <a href="https://YOUR-CHECKOUT-LINK-1" target="_blank" rel="noopener noreferrer" class="btn-gold">Buy Now</a>
+          <button class="btn-dark" type="button" onclick="addToCart('Victory Digital Planner', 15)">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-img">IMAGE COMING SOON</div>
+          <div class="card-tag">Digital PDF</div>
+          <h3>Victory Monthly Goal Planner</h3>
+          <p>Digital monthly goal setting and review PDF.</p>
+          <div class="price" data-gbp="12">£12.00</div>
+        </div>
+        <div class="card-actions">
+          <a href="https://YOUR-CHECKOUT-LINK-2" target="_blank" rel="noopener noreferrer" class="btn-gold">Buy Now</a>
+          <button class="btn-dark" type="button" onclick="addToCart('Victory Monthly Goal Planner', 12)">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-img">IMAGE COMING SOON</div>
+          <div class="card-tag">Digital PDF</div>
+          <h3>Victory Habit &amp; Focus Tracker</h3>
+          <p>Fillable digital habit and focus log PDF.</p>
+          <div class="price" data-gbp="10">£10.00</div>
+        </div>
+        <div class="card-actions">
+          <a href="https://YOUR-CHECKOUT-LINK-3" target="_blank" rel="noopener noreferrer" class="btn-gold">Buy Now</a>
+          <button class="btn-dark" type="button" onclick="addToCart('Victory Habit & Focus Tracker', 10)">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-img">IMAGE COMING SOON</div>
+          <div class="card-tag">Digital PDF</div>
+          <h3>Victory 90-Day Reset Workbook</h3>
+          <p>Downloadable 12-week digital reset guide PDF.</p>
+          <div class="price" data-gbp="18">£18.00</div>
+        </div>
+        <div class="card-actions">
+          <a href="https://YOUR-CHECKOUT-LINK-4" target="_blank" rel="noopener noreferrer" class="btn-gold">Buy Now</a>
+          <button class="btn-dark" type="button" onclick="addToCart('Victory 90-Day Reset Workbook', 18)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Apparel Section -->
+  <section class="section" id="apparel">
+    <div class="section-header">
+      <h2>Apparel</h2>
+      <p>Breathable performance wear and minimalist everyday staples.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div>
+          <div class="card-img">IMAGE COMING SOON</div>
+          <div class="card-tag">Apparel</div>
+          <h3>Victory Hoodie</h3>
+          <p>Heavyweight black pullover hoodie.</p>
+          <div class="price" data-gbp="45">£45.00</div>
+        </div>
+        <div class="card-actions">
+          <a href="https://YOUR-CHECKOUT-LINK-5" target="_blank" rel="noopener noreferrer" class="btn-gold">Buy Now</a>
+          <button class="btn-dark" type="button" onclick="addToCart('Victory Hoodie', 45)">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-img">IMAGE COMING SOON</div>
+          <div class="card-tag">Apparel</div>
+          <h3>Victory Classic Tee</h3>
+          <p>Everyday minimalist t-shirt.</p>
+          <div class="price" data-gbp="25">£25.00</div>
+        </div>
+        <div class="card-actions">
+          <a href="https://YOUR-CHECKOUT-LINK-6" target="_blank" rel="noopener noreferrer" class="btn-gold">Buy Now</a>
+          <button class="btn-dark" type="button" onclick="addToCart('Victory Classic Tee', 25)">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-img">IMAGE COMING SOON</div>
+          <div class="card-tag">Apparel</div>
+          <h3>Victory Oversized Sweatshirt</h3>
+          <p>Relaxed fit crewneck sweatshirt.</p>
+          <div class="price" data-gbp="40">£40.00</div>
+        </div>
+        <div class="card-actions">
+          <a href="https://YOUR-CHECKOUT-LINK-7" target="_blank" rel="noopener noreferrer" class="btn-gold">Buy Now</a>
+          <button class="btn-dark" type="button" onclick="addToCart('Victory Oversized Sweatshirt', 40)">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-img">IMAGE COMING SOON</div>
+          <div class="card-tag">Apparel</div>
+          <h3>Victory Joggers</h3>
+          <p>Comfortable tapered track pants.</p>
+          <div class="price" data-gbp="38">£38.00</div>
+        </div>
+        <div class="card-actions">
+          <a href="https://YOUR-CHECKOUT-LINK-8" target="_blank" rel="noopener noreferrer" class="btn-gold">Buy Now</a>
+          <button class="btn-dark" type="button" onclick="addToCart('Victory Joggers', 38)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottles & Gear Section -->
+  <section class="section" id="gear">
+    <div class="section-header">
+      <h2>Bottles &amp; Gear</h2>
+      <p>Everyday hydration and desk gear built to keep you moving forward.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div>
+          <div class="card-img">IMAGE COMING SOON</div>
+          <div class="card-tag">Gear</div>
+          <h3>Victory Insulated Bottle</h3>
+          <p>Matte black stainless steel water bottle.</p>
+          <div class="price" data-gbp="22">£22.00</div>
+        </div>
+        <div class="card-actions">
+          <a href="https://YOUR-CHECKOUT-LINK-9" target="_blank" rel="noopener noreferrer" class="btn-gold">Buy Now</a>
+          <button class="btn-dark" type="button" onclick="addToCart('Victory Insulated Bottle', 22)">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-img">IMAGE COMING SOON</div>
+          <div class="card-tag">Gear</div>
+          <h3>Victory Crown Cap</h3>
+          <p>Structured cap with crown emblem.</p>
+          <div class="price" data-gbp="22">£22.00</div>
+        </div>
+        <div class="card-actions">
+          <a href="https://YOUR-CHECKOUT-LINK-10" target="_blank" rel="noopener noreferrer" class="btn-gold">Buy Now</a>
+          <button class="btn-dark" type="button" onclick="addToCart('Victory Crown Cap', 22)">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-img">IMAGE COMING SOON</div>
+          <div class="card-tag">Gear</div>
+          <h3>Victory Desk Mat</h3>
+          <p>Minimalist matte black desk pad.</p>
+          <div class="price" data-gbp="28">£28.00</div>
+        </div>
+        <div class="card-actions">
+          <a href="https://YOUR-CHECKOUT-LINK-11" target="_blank" rel="noopener noreferrer" class="btn-gold">Buy Now</a>
+          <button class="btn-dark" type="button" onclick="addToCart('Victory Desk Mat', 28)">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-img">IMAGE COMING SOON</div>
+          <div class="card-tag">Gear</div>
+          <h3>Victory Gym Tote</h3>
+          <p>Durable heavyweight canvas carry bag.</p>
+          <div class="price" data-gbp="18">£18.00</div>
+        </div>
+        <div class="card-actions">
+          <a href="https://YOUR-CHECKOUT-LINK-12" target="_blank" rel="noopener noreferrer" class="btn-gold">Buy Now</a>
+          <button class="btn-dark" type="button" onclick="addToCart('Victory Gym Tote', 18)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Goal Hub -->
+  <section class="section" id="goal-hub">
+    <div class="goal-hub">
+      <h2>Goal Hub</h2>
+      <p>Use code <strong style="color: var(--gold);">VICTORY10</strong> in your cart for 10% off your order. Start with a digital planner and build your daily routine step by step.</p>
+      <a href="#planners" class="btn-gold">Start Planning</a>
+    </div>
+  </section>
+
+  <!-- Slide-out Cart -->
+  <div class="cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Cart">
+    <div>
+      <div class="cart-header">
+        <h3>Your Cart</h3>
+        <button class="close-btn" type="button" onclick="toggleCart()">&times;</button>
+      </div>
+      <div class="cart-items" id="cart-items">
+        <p style="color: var(--text-muted);">Your cart is empty.</p>
+      </div>
+    </div>
+
+    <div>
+      <div class="discount-box">
+        <label for="discount-input">Discounts</label>
+        <div class="discount-row">
+          <input type="text" id="discount-input" placeholder="Enter code (e.g. VICTORY10)">
+          <button class="btn-dark" type="button" style="padding: 8px 12px;" onclick="applyDiscount()">Apply</button>
+        </div>
+        <div class="discount-msg" id="discount-msg"></div>
+      </div>
+      <div class="summary-row" id="discount-summary" style="display: none; color: #7ee787;">
+        <span>Discount (<span id="discount-label"></span>)</span>
+        <span id="discount-amount">-£0.00</span>
+      </div>
+      <div class="summary-total">
+        <span>Total</span>
+        <span id="cart-total">£0.00</span>
+      </div>
+      <button class="btn-gold" type="button" style="width: 100%;" onclick="alert('Connect your checkout link or payment provider to complete orders.')">Checkout</button>
+    </div>
+  </aside>
+
+  <footer>
+    <div style="margin-bottom: 10px;">
+      <a href="#home">Home</a>
+      <a href="#planners">Planners</a>
+      <a href="#apparel">Apparel</a>
+      <a href="#gear">Bottles &amp; Gear</a>
+      <a href="mailto:hello@victorystore.com">Contact</a>
+    </div>
+    <p>&copy; 2026 VICTORY Storefront. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const currencyConfig = {
+      GBP: { symbol: '£', rate: 1 },
+      USD: { symbol: '$', rate: 1.27 },
+      EUR: { symbol: '€', rate: 1.17 },
+      CAD: { symbol: 'CA$', rate: 1.72 },
+      AUD: { symbol: 'A$', rate: 1.92 }
+    };
+    let currentCurrency = 'GBP';
+    const cart = [];
+    const discountCodes = { 'VICTORY10': 0.10 };
+    let appliedCode = null;
+
+    function formatPrice(gbpAmount) {
+      const cfg = currencyConfig[currentCurrency];
+      return cfg.symbol + (gbpAmount * cfg.rate).toFixed(2);
+    }
+
+    function changeCurrency(code) {
+      currentCurrency = code;
+      document.querySelectorAll('.price[data-gbp]').forEach(el => {
+        el.textContent = formatPrice(parseFloat(el.dataset.gbp));
+      });
+      renderCart();
+    }
+
+    function toggleCart() {
+      document.getElementById('cart-drawer').classList.toggle('open');
+      document.getElementById('cart-overlay').classList.toggle('open');
+    }
+
+    function addToCart(name, gbpPrice) {
+      const existing = cart.find(item => item.name === name);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ name, price: gbpPrice, qty: 1 });
+      }
+      renderCart();
+      document.getElementById('cart-drawer').classList.add('open');
+      document.getElementById('cart-overlay').classList.add('open');
+    }
+
+    function changeQty(index, delta) {
+      cart[index].qty += delta;
+      if (cart[index].qty <= 0) {
+        cart.splice(index, 1);
+      }
+      renderCart();
+    }
+
+    function applyDiscount() {
+      const code = document.getElementById('discount-input').value.trim().toUpperCase();
+      const msg = document.getElementById('discount-msg');
+      if (!code) {
+        appliedCode = null;
+        msg.textContent = '';
+        renderCart();
+        return;
+      }
+      if (discountCodes[code]) {
+        appliedCode = code;
+        msg.style.color = '#7ee787';
+        msg.textContent = `${code} applied (${discountCodes[code] * 100}% off).`;
+      } else {
+        appliedCode = null;
+        msg.style.color = '#ff7b72';
+        msg.textContent = 'Invalid discount code.';
+      }
+      renderCart();
+    }
+
+    function renderCart() {
+      const itemsEl = document.getElementById('cart-items');
+      const countEl = document.getElementById('cart-count');
+      const totalEl = document.getElementById('cart-total');
+      const discountSummary = document.getElementById('discount-summary');
+      const discountLabel = document.getElementById('discount-label');
+      const discountAmountEl = document.getElementById('discount-amount');
+
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+      let discountValue = 0;
+      if (appliedCode && discountCodes[appliedCode] && subtotal > 0) {
+        discountValue = subtotal * discountCodes[appliedCode];
+        discountSummary.style.display = 'flex';
+        discountLabel.textContent = appliedCode;
+        discountAmountEl.textContent = '-' + formatPrice(discountValue);
+      } else {
+        discountSummary.style.display = 'none';
+      }
+
+      countEl.textContent = totalQty;
+      totalEl.textContent = formatPrice(Math.max(0, subtotal - discountValue));
+
+      if (cart.length === 0) {
+        itemsEl.innerHTML = '<p style="color: var(--text-muted);">Your cart is empty.</p>';
+        return;
+      }
+
+      itemsEl.innerHTML = cart.map((item, i) => `
+        <div class="cart-item">
+          <div>
+            <div><strong>${item.name}</strong></div>
+            <div style="color: var(--text-muted);">${formatPrice(item.price * item.qty)}</div>
+          </div>
+          <div class="qty-controls">
+            <button type="button" onclick="changeQty(${i}, -1)">-</button>
+            <span style="margin: 0 4px;">${item.qty}</span>
+            <button type="button" onclick="changeQty(${i}, 1)">+</button>
+          </div>
+        </div>
+      `).join('');
+    }
+  </script>
+
+</body>
+</html>
